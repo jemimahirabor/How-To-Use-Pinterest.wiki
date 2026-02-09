@@ -2,11 +2,12 @@
 
 We all love Pinterest
 
-| col1 | col2 | col3 |​
+ col1 | col2 | col3 |​
 
----  | --- | ---​
+--- | --- | ---​
 
 | col1 text | col2 text | col3 text |​
+
 
 | Information type | Description |​
 
@@ -20,9 +21,6 @@ do this?" |​
 
 | Reference | Use it to provide additional information, such as a table with
 reference values, or additional information |​
-
-[shared image (1).jpg ] (mailto:irabor.jemimah@marklite.com)​
-
 
 ## Heading 2
 ### Heading 3
