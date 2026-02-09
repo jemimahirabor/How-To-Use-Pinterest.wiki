@@ -22,6 +22,8 @@ do this?" |​
 | Reference | Use it to provide additional information, such as a table with
 reference values, or additional information |​
 
+[shared image (1).jpg]
+
 ## Heading 2
 ### Heading 3
 Example:​
