@@ -27,7 +27,6 @@ reference values, or additional information |​
 
 ## Heading 2
 ### Heading 3
-Example:​
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+[jemimah.irabor@marklite.com](mailto:jemimah.irabor@marklite.com)
 Welcome to the How-To-Use-Pinterest wiki!
