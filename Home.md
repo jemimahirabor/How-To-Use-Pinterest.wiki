@@ -21,6 +21,12 @@ do this?" |​
 | Reference | Use it to provide additional information, such as a table with
 reference values, or additional information |​
 
+[shared image (1).jpg ] (mailto:irabor.jemimah@marklite.com)​
+
+
 ## Heading 2
 ### Heading 3
+Example:​
+
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 Welcome to the How-To-Use-Pinterest wiki!
