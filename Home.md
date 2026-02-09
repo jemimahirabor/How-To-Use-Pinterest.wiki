@@ -1,7 +1,8 @@
-#  Heading 1
+ Heading 1
+
 We all love Pinterest
 
-|col1 | col2 | col3 |​
+| col1 | col2 | col3 |​
 
 ---  | --- | ---​
 
@@ -19,8 +20,6 @@ do this?" |​
 
 | Reference | Use it to provide additional information, such as a table with
 reference values, or additional information |​
-
-
 
 ## Heading 2
 ### Heading 3
