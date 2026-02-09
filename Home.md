@@ -22,7 +22,8 @@ do this?" |​
 | Reference | Use it to provide additional information, such as a table with
 reference values, or additional information |​
 
-|https://github.com/jemimahirabor/How-To-Use-Pinterest/blob/main/shared%20image%20(1).jpg|
+![shared image (1)](https://github.com/user-attachments/assets/c5ac01af-0ef5-41ea-bc7b-98b00b9e6269)
+
 
 ## Heading 2
 ### Heading 3
