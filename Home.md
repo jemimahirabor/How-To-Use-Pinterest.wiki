@@ -7,11 +7,6 @@
 ​
  # Heading 1
 
-|  Col1  |  Col2  |  Col3  |
----|---|---​ 
-| Col1 text  | Col2 text  | Col3 text  |​
-
-
 | Information type | Description |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
