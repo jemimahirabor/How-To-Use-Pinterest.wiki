@@ -27,8 +27,7 @@ To be able to add movies/shows to your list, you need to be logged into the Netf
 2.The movie/show depicted would be added to your list.
 
 3.To access your list, click on the "My Netflix" section and it appears there.
-# 
-![my netflix](https://github.com/user-attachments/assets/b13aee9d-4e0e-4bbd-b8d7-ac4b472333c4)
+<img width="605" height="605" right="image" src="https://github.com/user-attachments/assets/144f58bb-0640-423b-a533-52fdd5e635ae" />
 
 ## How to search for movies/shows to watch
  ### Prerequisites
@@ -39,7 +38,7 @@ To search for movies/shows to watch, you need to be logged into your Netflix acc
 
 ## How to find a movie/show category
 ### Prerequisites
-To search for movies/shows to watch, you need to be logged into your Netflix account.
+To find a movie/show category to watch, you need to be logged into your Netflix account.
 ### Steps
 1.Click on the "categories" dropdown to access different genres of movies/shows.
 ![category](https://github.com/user-attachments/assets/cc64d6a6-7aca-4ac3-9624-0dc93b76c547)
@@ -62,7 +61,7 @@ To download a movie/show, you need to be logged into your Netflix account and ha
 To access your downloads, you need to be logged into your Netflix account.
 ### Steps
 1. Click on the download icon at the top right corner of your screen.
-![To access downloads](https://github.com/user-attachments/assets/6a473e9d-5957-4790-88aa-0de8b9ee5d52)
+![To access downloads](https://github.com/user-attachments/assets/7df99afa-7d8a-4bc9-b70b-f583bd735e28)
 
 # Summary
 Thanks to Netflix, you can enjoy movies/shows from the comfort of your home, on your devices and share your subscription with friends. Enjoy!
