@@ -1,11 +1,14 @@
- # Table of Contents​
+ # A Beginner Guide On Using Netflix
 
-1. [My Topic Title](#Heading-1)​
+1. [What is Netflix and what is it used for?](#Heading-1)​
 
 2. [My topic subtitle](#my-topic-subtitle)​
 
 ​
  # Heading 1
+| col1 | col2| col3 |
+--- | --- | ---
+|col1 text| col2 text| col3 text|
 
 | Information type | Description |
  --- | ---
@@ -47,5 +50,5 @@
 ## Heading 2
 ### Heading 3
 
-[jemimah.irabor@marklite.com](mailto:jemimah.irabor@marklite.com)
-Welcome to the How-To-Use-Pinterest wiki!
+Contact for more info: [jemimah.irabor@marklite.com](mailto:jemimah.irabor@marklite.com)
+
